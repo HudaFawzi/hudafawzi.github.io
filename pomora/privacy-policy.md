@@ -27,7 +27,7 @@ Pomora doesn't have permission to use the internet, so nothing it keeps can be s
 - **Alarms and reminders:** so a session ends on time even while the phone is idle.
 - **Vibration:** to buzz with the chime when a session ends.
 - **Foreground service:** so the chime can play for a few seconds while Pomora isn't open.
-- **Google Play billing:** to offer tips through Google Play.
+- **Google Play billing:** so you can support Pomora through Google Play.
 - **Network state:** comes with Google Play's billing library, which checks whether the phone is online. It doesn't let Pomora use the internet.
 
 ## Backups
@@ -38,9 +38,9 @@ If backup is turned on for your phone, Android may include Pomora's session hist
 
 To delete everything Pomora has stored on your phone, uninstall it, or clear its storage from Pomora's page in Android's settings. Copies in your phone's backup are managed in its backup settings.
 
-## Tips
+## Supporting Pomora
 
-Tips are optional and unlock nothing. If you leave one, Google Play takes the payment under its own privacy policy, and the developer of Pomora never sees your payment details. Pomora only learns whether the tip went through, so it can say thank you. It keeps no record of your tips, apart from a note, while a payment is still pending, to finish it later.
+Supporting Pomora is optional and unlocks nothing. If you do, Google Play takes the payment under its own privacy policy, and the developer of Pomora never sees your payment details. Pomora only learns whether the payment went through, so it can say thank you. It keeps no record of your payments, apart from a note, while one is still pending, to finish it later.
 
 Google Play's billing library also keeps a small technical log for Google on the phone. Pomora can't send it anywhere, and it isn't included in backups.
 
