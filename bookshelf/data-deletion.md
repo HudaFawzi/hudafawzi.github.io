@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /data-deletion
+---
+
 # Data Deletion Policy for Bookshelf
 
 **Effective Date:** February 19, 2026

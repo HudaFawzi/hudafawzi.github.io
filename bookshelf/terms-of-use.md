@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /terms-of-use
+---
+
 # Terms of Use for Bookshelf
 
 **Effective Date:** August 9, 2026  
