@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /about
+---
+
 # About Bookshelf
 
 Bookshelf is a reading discovery and personal library companion app built by **Huda AbuSharr**.

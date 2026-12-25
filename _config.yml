@@ -1,2 +1,6 @@
 include:
   - .well-known
+
+# Old addresses (before the Bookshelf pages moved into bookshelf/) forward to the new ones.
+plugins:
+  - jekyll-redirect-from

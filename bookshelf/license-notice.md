@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /license-notice
+---
+
 # Proprietary License Notice
 
 Copyright (c) 2026 Huda AbuSharr.  

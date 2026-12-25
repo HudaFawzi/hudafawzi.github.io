@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /support
+---
+
 # Bookshelf Support
 
 For support, contact: **bookshelf.developer@gmail.com**

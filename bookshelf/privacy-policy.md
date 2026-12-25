@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /privacy-policy
+---
+
 # Privacy Policy for Bookshelf
 
 **Effective Date:** November 1, 2026  
