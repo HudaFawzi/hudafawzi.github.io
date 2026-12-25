@@ -9,7 +9,8 @@ Bookshelf is a reading discovery and personal library companion app built by **H
 
 ## What Bookshelf Offers
 
-- Discover books through featured picks, categories, bundled Goodreads-derived discovery picks, and library-based recommendations
+- Read 75,000+ free public-domain classics from Project Gutenberg in the app, or open your own EPUB and PDF files
+- Discover books through featured picks, categories, and recommendations based on your library
 - Search and browse book metadata from Google Books and Open Library
 - Open previews, external reading links, downloads, PDFs, or EPUBs when available
 - Read supported EPUBs in the in-app reader with saved progress and reader preferences
@@ -26,8 +27,7 @@ Bookshelf is a reading discovery and personal library companion app built by **H
 
 - Full-book access is not guaranteed for every title because previews, EPUBs, downloads, and external reading links depend on third-party providers.
 - AI responses are generated automatically and may be inaccurate, so important details should be verified.
-- Bundled Goodreads-derived discovery picks do not send your personal data to Goodreads.
-- Community reviews, user ratings, and public reader profiles are not included in this release.
+- Ratings, reviews, and reader profiles are optional. Your profile is private unless you choose to make it public.
 - Non-premium users may see ads, including banner, interstitial, native, or rewarded formats.
 
 ## Transparency
