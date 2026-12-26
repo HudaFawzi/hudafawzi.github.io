@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bookshelf</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #fbf8f3; color: #1f1b16;
+  }
+  main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+  h1 { font-size: 1.6rem; margin: 0 0 .75rem; }
+  p { line-height: 1.5; margin: 0 0 1.5rem; color: #4f4539; }
+  .button {
+    display: block; padding: .9rem 1.2rem; margin: .6rem 0; border-radius: 999px;
+    font-weight: 600; text-decoration: none; background: #7a5a2b; color: #fff;
+  }
+  .button.secondary { background: transparent; color: #7a5a2b; border: 1px solid #7a5a2b; }
+  a { color: #7a5a2b; }
+  [hidden] { display: none !important; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #17130e; color: #ece0d4; }
+    p { color: #d3c4b4; }
+    .button { background: #ebbf86; color: #432c06; }
+    .button.secondary { background: transparent; color: #ebbf86; border-color: #ebbf86; }
+    a { color: #ebbf86; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div id="book" hidden>
+    <h1>Open this book in Bookshelf</h1>
+    <p>Someone shared a book with you from Bookshelf, a free app for finding your next book and reading free classics.</p>
+    <a class="button" id="open" hidden>Open in Bookshelf</a>
+    <a class="button secondary" href="https://play.google.com/store/apps/details?id=com.huda.bookshelf">Get Bookshelf on Google Play</a>
+  </div>
+  <div id="missing">
+    <h1>Page not found</h1>
+    <p>There's nothing at this address. <a href="/bookshelf/">Go to the Bookshelf home page</a>.</p>
+  </div>
+</main>
+<script>
+  // Book links the app shares (https://hudafawzi.github.io/book/{id}) open the app when it's
+  // installed; this page is for people who don't have it yet.
+  var match = location.pathname.match(/^\/book\/([A-Za-z0-9_.~%-]+)\/?$/);
+  if (match) {
+    document.getElementById('book').hidden = false;
+    document.getElementById('missing').hidden = true;
+    if (/Android/i.test(navigator.userAgent)) {
+      var play = 'https://play.google.com/store/apps/details?id=com.huda.bookshelf';
+      var open = document.getElementById('open');
+      open.href = 'intent://book/' + match[1] +
+        '#Intent;scheme=bookshelf;package=com.huda.bookshelf;S.browser_fallback_url=' +
+        encodeURIComponent(play) + ';end';
+      open.hidden = false;
+    }
+  }
+</script>
+</body>
+</html>
