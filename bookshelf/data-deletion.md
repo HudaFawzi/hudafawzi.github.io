@@ -6,7 +6,7 @@ redirect_from:
 # Data Deletion Policy for Bookshelf
 
 **Effective Date:** February 19, 2026  
-**Last Updated:** December 26, 2026
+**Last Updated:** December 27, 2026
 
 This page explains how to delete your Bookshelf account and the personal data linked to it.
 
@@ -24,6 +24,7 @@ This page explains how to delete your Bookshelf account and the personal data li
 - your ratings and reviews, which are also taken out of each book's average;
 - whom you follow and who follows you, and the photo you show to other readers;
 - the reports you made about reviews or readers, and the readers you blocked;
+- your notification tokens, which community notifications you want, and your notifications list;
 - your AI usage counts.
 
 ## 3. What Is Kept

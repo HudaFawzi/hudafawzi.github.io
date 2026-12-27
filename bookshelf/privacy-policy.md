@@ -6,7 +6,7 @@ redirect_from:
 # Privacy Policy for Bookshelf
 
 **Effective Date:** November 1, 2026  
-**Last Updated:** December 26, 2026
+**Last Updated:** December 27, 2026
 
 Huda AbuSharr, an independent developer, operates the Bookshelf mobile application.
 
@@ -29,7 +29,7 @@ Depending on how you use Bookshelf, we may process the following categories of i
 - **Purchase and Entitlement Data:** Remove Ads status, Premium status, purchase metadata, and entitlement-verification data.
 - **Device and Diagnostics Data:** app version, device and operating-system details, and crash reports.
 - **App Usage Data:** app usage events collected through Firebase Analytics, such as screens and features used, purchases (product, price, and order ID), genres you choose, how long each reading session lasts (not which book), the IDs of books you put on a shelf or open the list of stores for, the stars you give when you post a review (not the book or the review), how long your searches are and how many results they find (not the words you search for), and, when you open the list of stores for a book, your country and which stores it offers. These events come with device identifiers such as the Firebase app instance ID and, where permitted, the advertising ID. If reminders don't arrive, we also record your device's manufacturer and whether the system limits the app in the background. We use this to understand how Bookshelf is used and improve it.
-- **Messaging Data:** Firebase Cloud Messaging (FCM) token when you are signed in and notifications are enabled. If you have an account, our community service also keeps your device's FCM token with your user ID, and which community notifications you want, to tell you when a reader follows you (with the name on their reviews and the photo they show) or when a review, photo, or bio of yours is hidden or shown again. The token is removed when you sign out or delete your account, or when it stops working.
+- **Messaging Data:** Firebase Cloud Messaging (FCM) token when you are signed in and notifications are enabled. If you have an account, our community service also keeps your device's FCM token with your user ID, and which community notifications you want, to tell you when a reader follows you (with the name on their reviews and the photo they show) or when a review, photo, or bio of yours is hidden or shown again. The token is removed when you sign out or delete your account, or when it stops working. It also keeps these notices for 90 days, even when the notifications are turned off, so you can see them under Notifications in the app; they're deleted with your account.
 - **Advertising Data:** ad-related identifiers and interaction events for non-premium users, subject to platform settings and applicable consent choices.
 - **Content Request Data:** search, preview, EPUB lookup, download, and external-link request parameters used to fetch book metadata or reading content.
 
@@ -92,7 +92,7 @@ Scanner images are processed for identification and are not stored by Bookshelf 
 
 AI usage counts are also stored with your account to apply free-use limits and are deleted with your account. If you report AI-generated content, the report, including that content and your user ID, is kept for review and isn't removed when you delete your account.
 
-Ratings and reviews stay public until you delete them or your account. Deleting your account deletes your ratings, reviews, review name, follows, the photo you show to other readers, the reports you made, your blocks, and the notification tokens and choices kept by our community service, and takes your ratings out of each book's average. If an account is stopped from posting for breaking the community rules, a record of that, with its user ID, is kept so it can't post again.
+Ratings and reviews stay public until you delete them or your account. Deleting your account deletes your ratings, reviews, review name, follows, the photo you show to other readers, the reports you made, your blocks, and the notification tokens, choices, and notifications list kept by our community service, and takes your ratings out of each book's average. If an account is stopped from posting for breaking the community rules, a record of that, with its user ID, is kept so it can't post again.
 
 ## 6. Security
 
@@ -121,7 +121,7 @@ You can delete your Bookshelf account and its synced data, including your librar
 - **In the app:** open **Settings > Delete account** and confirm with your Google account or password.
 - **By email, without the app:** send a message to **bookshelf.developer@gmail.com** from the email address on your account, with the subject "Delete my Bookshelf account". We'll delete the account within 30 days and confirm by email.
 
-Deleting your account removes your account, library, profile, public profile, synced reading data, AI usage counts, ratings, reviews, follows, the photo you show to other readers, the reports you made, your blocks, and your notification tokens and choices. Purchase records, crash reports, and analytics data are kept as described in section 5. Reports you made about AI-generated content are kept for review, and a record of an account stopped from posting is kept so it can't post again.
+Deleting your account removes your account, library, profile, public profile, synced reading data, AI usage counts, ratings, reviews, follows, the photo you show to other readers, the reports you made, your blocks, and your notification tokens, choices, and notifications list. Purchase records, crash reports, and analytics data are kept as described in section 5. Reports you made about AI-generated content are kept for review, and a record of an account stopped from posting is kept so it can't post again.
 
 Deleting your account does not cancel a Premium subscription; cancel it in Google Play.
 
