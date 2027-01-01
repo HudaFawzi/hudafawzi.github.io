@@ -6,7 +6,7 @@ redirect_from:
 # Privacy Policy for Bookshelf
 
 **Effective Date:** November 1, 2026  
-**Last Updated:** December 27, 2026
+**Last Updated:** January 1, 2027
 
 Huda AbuSharr, an independent developer, operates the Bookshelf mobile application.
 
@@ -19,6 +19,7 @@ Depending on how you use Bookshelf, we may process the following categories of i
 - **Account Information:** email address, user ID, display name, profile photo if you choose to add one, and sign-in details for email/password or Google sign-in. A resized copy of your profile photo is stored with your account so it syncs across your devices. Other readers see it only if you turn on Show photo to other readers: then a small copy is kept by our community service and shown next to your reviews and on your public profile, until you turn it off or remove the photo.
 - **Public Profile Data:** if you turn on a public profile, other readers can open it from your reviews. It shows the name on your reviews (until you choose one, the first word of your display name) and only the parts you choose to show: your bio, favorite genres, the list of your ratings and reviews, your library's books with their titles, covers, and favorite, read, or saved status, and who follows you and whom you follow. Readers you follow see that same name. Your choice of parts is stored with your account, and hidden parts aren't shown to other readers. Your list of ratings and reviews is always visible to you in the app.
 - **Ratings, Reviews, and Reports:** if you're signed in and rate or review a book, your stars, review text, the name you choose to show on reviews, your user ID, the book's title, author, and cover link, and when you posted. Your rating counts toward the book's public average, and your review and chosen name are visible to everyone who opens that book. If you report a review or a reader (their name, photo, bio, or account), or block a reader, we keep the report or block with your user ID; for a reported name or bio we also keep the text you saw, so a moderator can check it. Your email address is never shown.
+- **Community Posts, Replies, and Likes:** if you post in the community, or reply to or like a post or review, we process your text, any quote or book you add, your likes, the name on your reviews, and when you did it. Everyone who opens the community page or the book's page can see your posts and replies with that name. We tell readers when someone replies to them or likes what they shared; a reply notification includes the reply, and these notices are also shown for up to 90 days. If you report a post or reply, we keep the report with your user ID. Usage events record that you posted, replied, or liked something, not what you wrote.
 - **Synced Reading Data (Premium):** your reading position, bookmarks, highlights and notes for each book, stored with your account so they're available on your other devices and deleted with your account.
 - **Your Own Book Files:** EPUB and PDF files you open in Bookshelf are copied into the app's storage on your phone. They aren't uploaded or synced and aren't included in Android's cloud backup. With Premium, your place, bookmarks, highlights, and notes in them sync like those of any other book.
 - **User Library Data:** book identifiers, titles, authors, ISBNs, cover-image URLs, links to free copies of the book, favorite, read, and saved book states, library-sync metadata, and account-linked library records.
@@ -41,6 +42,7 @@ We use collected data to:
 - support guest mode;
 - sync reading state across devices;
 - show book ratings, reviews, and public profiles, and moderate them: reports can hide a review, a photo, or a bio, and accounts that repeatedly break the community rules can be stopped from posting;
+- show posts, replies, and likes, and moderate them in the same way: reports can hide a post or a reply;
 - provide book search, discovery, library, scanner, reading, and download features;
 - open previews, EPUBs, downloads, or external reading links when available;
 - generate optional AI-powered chat, summaries, recommendations, scanner help, and Movie-to-Book results;
@@ -60,7 +62,7 @@ Bookshelf uses third-party services, including:
 - Google sign-in;
 - Google AdMob and its mediation partners, including Meta Audience Network, Unity Ads, InMobi, and Liftoff Monetize;
 - Google Play Billing, In-App Updates, and In-App Review;
-- Cloudflare Workers, D1, and R2 for purchase-entitlement verification; for storing and serving ratings and reviews, reports, who follows whom, and the profile photos readers choose to show; for sending community notifications (new followers, and news about your own reviews, photo, or bio) through Firebase Cloud Messaging; for writing and storing AI book summaries; and for serving copies of Project Gutenberg's books, covers, and catalog, including searches of that catalog;
+- Cloudflare Workers, D1, and R2 for purchase-entitlement verification; for storing and serving ratings and reviews, posts, replies, and likes, reports, who follows whom, and the profile photos readers choose to show; for sending community notifications (new followers, replies, and news about your own reviews, posts, replies, photo, or bio) through Firebase Cloud Messaging; for writing and storing AI book summaries; and for serving copies of Project Gutenberg's books, covers, and catalog, including searches of that catalog;
 - Google Books API;
 - Open Library API;
 - Gutendex and Project Gutenberg;
@@ -92,7 +94,9 @@ Scanner images are processed for identification and are not stored by Bookshelf 
 
 AI usage counts are also stored with your account to apply free-use limits and are deleted with your account. If you report AI-generated content, the report, including that content and your user ID, is kept for review and isn't removed when you delete your account.
 
-Ratings and reviews stay public until you delete them or your account. Deleting your account deletes your ratings, reviews, review name, follows, the photo you show to other readers, the reports you made, your blocks, and the notification tokens, choices, and notifications list kept by our community service, and takes your ratings out of each book's average. If an account is stopped from posting for breaking the community rules, a record of that, with its user ID, is kept so it can't post again.
+Posts, replies, and likes are stored on Cloudflare until you remove them or delete your account. Deleting a post or review also deletes the replies to it.
+
+Ratings and reviews stay public until you delete them or your account. Deleting your account deletes your ratings, reviews, posts, replies, likes, review name, follows, the photo you show to other readers, the reports you made, your blocks, and the notification tokens, choices, and notifications list kept by our community service, and takes your ratings out of each book's average. If an account is stopped from posting for breaking the community rules, a record of that, with its user ID, is kept so it can't post again.
 
 ## 6. Security
 
@@ -110,7 +114,7 @@ Because Bookshelf relies on cloud providers and external content services, data 
 
 ## 9. Your Rights
 
-Depending on your local laws, you may have the right to access, correct, or delete personal data. You can use Settings to manage notifications and, where shown, advertising consent. You can delete a rating or review at any time from the book's page.
+Depending on your local laws, you may have the right to access, correct, or delete personal data. You can use Settings to manage notifications and, where shown, advertising consent. You can delete a rating or review at any time from the book's page, and your posts and replies where they appear in the app.
 
 You can also remove local data by clearing saved chat history where available, clearing app storage, or uninstalling the app. Files saved through Android Downloads must be deleted from your device separately.
 
@@ -121,7 +125,7 @@ You can delete your Bookshelf account and its synced data, including your librar
 - **In the app:** open **Settings > Delete account** and confirm with your Google account or password.
 - **By email, without the app:** send a message to **bookshelf.developer@gmail.com** from the email address on your account, with the subject "Delete my Bookshelf account". We'll delete the account within 30 days and confirm by email.
 
-Deleting your account removes your account, library, profile, public profile, synced reading data, AI usage counts, ratings, reviews, follows, the photo you show to other readers, the reports you made, your blocks, and your notification tokens, choices, and notifications list. Purchase records, crash reports, and analytics data are kept as described in section 5. Reports you made about AI-generated content are kept for review, and a record of an account stopped from posting is kept so it can't post again.
+Deleting your account removes your account, library, profile, public profile, synced reading data, AI usage counts, ratings, reviews, posts, replies, likes, follows, the photo you show to other readers, the reports you made, your blocks, and your notification tokens, choices, and notifications list. Purchase records, crash reports, and analytics data are kept as described in section 5. Reports you made about AI-generated content are kept for review, and a record of an account stopped from posting is kept so it can't post again.
 
 Deleting your account does not cancel a Premium subscription; cancel it in Google Play.
 
